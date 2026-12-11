@@ -1,0 +1,21 @@
+# Data volumes
+prometheus-data/
+grafana-data/
+loki-data/
+tempo-data/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
